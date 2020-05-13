@@ -1,6 +1,6 @@
-# Button Stack Documentation and Style Guide
+# GGIRCS Technical Documentation and Style Guide
 
-The Button Stack is currently a work in progress, in use in the CAS CIIP portal ([https://github.com/bcgov/cas-ciip-portal](https://github.com/bcgov/cas-ciip-portal)). It is a composed of a backend made with a PostgreSQL database and an Express server with a PostGraphile API, and a frontend made with Next.js, React, Relay and TypeScript.
+The technical stack is a composed of a backend made with a PostgreSQL database and an Express server with a PostGraphile API, and a frontend made with Next.js, React, Relay and TypeScript.
 
 This document defines the interactions between the elements of the stack, and the various style conventions used across the code base.
 
